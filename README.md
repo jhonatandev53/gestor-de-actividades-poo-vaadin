@@ -56,3 +56,6 @@ src/main/
 │       └── MainView.java           # Vista principal (@Route("")) y componentes reactivos en Vaadin
 └── resources/
     └── application.properties      # Configuración de la aplicación
+
+
+ENLACE DEL VIDEO: https://youtu.be/2DvS_8EMbas
